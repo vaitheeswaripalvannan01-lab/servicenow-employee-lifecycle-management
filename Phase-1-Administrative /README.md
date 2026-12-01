@@ -59,5 +59,6 @@ ServiceNow PDI, Studio, UI policies, data policies, client scripts (JavaScript),
 The tables are standalone, so SLA and built-in approvals are not available. A production version would extend the Task table.
 
 ## Next phases
-- Service catalog and Flow Designer
-- Business rules, script includes and notifications
+- Service catalog
+- Record Producer
+- Order Guide
