@@ -58,7 +58,7 @@ The Offboarding category containing the available catalog items.
 
 <img width="1191" height="650" alt="image" src="https://github.com/user-attachments/assets/db6daf1f-5ffc-4846-b50f-755a21ac0762" />
 
-### 4.3 catalog Item**
+### 4.3 catalog Item
 
 Asset Return Request / Employee Exit Request
 
