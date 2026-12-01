@@ -46,17 +46,20 @@ Allows users to submit an offboarding request for an employee who is leaving the
 
 ## 4. Implementation Screenshots
 
-**Catalog**
+### 4.1 Catalog
+
 The Employee Lifecycle Services catalog configuration.
 
 <img width="1508" height="651" alt="image" src="https://github.com/user-attachments/assets/125beaaa-730c-498d-a648-0a3f7e6fd41b" />
 
-**Catalog Category – Offboarding**
+### 4.2 Catalog Category – Offboarding**
+
 The Offboarding category containing the available catalog items.
 
 <img width="1191" height="650" alt="image" src="https://github.com/user-attachments/assets/db6daf1f-5ffc-4846-b50f-755a21ac0762" />
 
-**catalog Item**
+### 4.3 catalog Item**
+
 Asset Return Request / Employee Exit Request
 
 <img width="1190" height="688" alt="image" src="https://github.com/user-attachments/assets/dd1730a4-f18f-41ab-b28a-dc6f22c248db" />
